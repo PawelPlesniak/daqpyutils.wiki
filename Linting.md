@@ -1,0 +1,1 @@
+Taplo does not have a configuration as it would require a separate dedicated file. This can be introduced, but the current setup is cleaner.
